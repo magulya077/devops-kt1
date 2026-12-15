@@ -1,0 +1,2 @@
+* text=auto
+/app/check.sh text eol=lf
